@@ -1,0 +1,2 @@
+# PokeGuerra
+Aura+Ego
